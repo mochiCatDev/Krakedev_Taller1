@@ -32,4 +32,14 @@ public class Cuenta {
         System.out.println("Saldo: %.2f".formatted(saldo));
         System.out.println("************************************");
     }
+
+    public void imprimirConMiEstilo() {
+        System.out.println("+----------------------------------+");
+        System.out.println("|              Cuenta              |");
+        System.out.println("+----------------------------------+");
+        System.out.println("| Número de Cuenta: %-16s |".formatted(id));
+        System.out.println("| Tipo: %-28s |".formatted(tipo));
+        System.out.println("| Saldo: %-27.2f |".formatted(saldo));
+        System.out.println("+-----------------------------------");
+    }
 }
