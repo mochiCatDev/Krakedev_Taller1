@@ -5,6 +5,14 @@ public class Cuenta {
     private String tipo;
     private double saldo;
 
+    // constructores
+    public Cuenta(String id) { this.id = id; }
+    public Cuenta(String id, String tipo, double saldo) {
+        this.id = id;
+        this.tipo = tipo;
+        this.saldo = saldo;
+    }
+
     // getters
     public String getId() { return id; }
     public String getTipo() { return tipo; }
