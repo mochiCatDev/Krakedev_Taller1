@@ -40,6 +40,6 @@ public class Cuenta {
         System.out.println("| Número de Cuenta: %-14s |".formatted(id));
         System.out.println("| Tipo: %-26s |".formatted(tipo));
         System.out.println("| Saldo: %-25.2f |".formatted(saldo));
-        System.out.println("+-----------------------------------");
+        System.out.println("+----------------------------------+");
     }
 }
