@@ -21,4 +21,15 @@ public class Cuenta {
     // setters
     public void setTipo(String tipo) { this.tipo = tipo; }
     public void setSaldo(double saldo) { this.saldo = saldo; }
+
+    // métodos
+    public void imprimir() {
+        System.out.println("************************************");
+        System.out.println("               Cuenta               ");
+        System.out.println("************************************");
+        System.out.println("Número de Cuenta: %s".formatted(id));
+        System.out.println("Tipo: %s".formatted(tipo));
+        System.out.println("Saldo: %.2f".formatted(saldo));
+        System.out.println("************************************");
+    }
 }
